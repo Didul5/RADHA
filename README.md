@@ -12,7 +12,7 @@ You can find the demo video here: https://drive.google.com/file/d/1qYpDMUo2Yg7P7
 
 ## 🌟 Features
 
-- *Dual AI Models*: Choose between local Qwen 2.5-7B (privacy-focused) or Groq Llama 3.3-70B (performance-focused)
+- *Dual AI Models*: Choose between local Qwen 2.5-7B (privacy-focused) or Groq OpenAI GPT OSS 120B (performance-focused)
 - *Interactive Chat Assistant*: Natural conversations with context retention
 - *Content Generation*: Create notes, quizzes, and summaries
 - *Doubt Solving*: Get instant answers with detailed explanations
